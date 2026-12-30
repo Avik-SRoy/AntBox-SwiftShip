@@ -1,0 +1,706 @@
+[
+  {
+    "invoice_id": "INV-2001",
+    "order_id": "ORD-1001",
+    "carrier": "ApexCargo",
+    "amount": "$188.08",
+    "currency": "",
+    "invoice_date": "2026-12-12T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2002",
+    "order_id": "ORD-1002",
+    "carrier": "MetroHaul",
+    "amount": "199.91",
+    "currency": "EUR",
+    "invoice_date": "2026-12-13"
+  },
+  {
+    "invoice_id": "INV-2003",
+    "order_id": "ORD-1003",
+    "carrier": "MetroHaul",
+    "amount": "£401.69",
+    "currency": "",
+    "invoice_date": "14/12/2026"
+  },
+  {
+    "invoice_id": "INV-2004",
+    "order_id": "ORD-1004",
+    "carrier": "FastFreight",
+    "amount": "19393.33",
+    "currency": "INR",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2005",
+    "order_id": "ORD-1005",
+    "carrier": "ApexCargo",
+    "amount": "$88.48",
+    "currency": "",
+    "invoice_date": "2026-12-16T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2006",
+    "order_id": "ORD-1006",
+    "carrier": "MetroHaul",
+    "amount": "393.20",
+    "currency": "USD",
+    "invoice_date": "2026-12-17"
+  },
+  {
+    "invoice_id": "INV-2007",
+    "order_id": "ORD-1007",
+    "carrier": "FastFreight",
+    "amount": "€591.74",
+    "currency": "",
+    "invoice_date": "18/12/2026"
+  },
+  {
+    "invoice_id": "INV-2008",
+    "order_id": "ORD-1008",
+    "carrier": "FastFreight",
+    "amount": "169.39",
+    "currency": "GBP",
+    "invoice_date": "Dec 19, 2026"
+  },
+  {
+    "invoice_id": "INV-2009",
+    "order_id": "ORD-1009",
+    "carrier": "ApexCargo",
+    "amount": "₹34,273.33",
+    "currency": "",
+    "invoice_date": "2026-12-20T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2010",
+    "order_id": "ORD-1010",
+    "carrier": "MetroHaul",
+    "amount": "150.18",
+    "currency": "USD",
+    "invoice_date": "2026-12-21"
+  },
+  {
+    "invoice_id": "INV-2011",
+    "order_id": "ORD-1010",
+    "carrier": "MetroHaul",
+    "amount": "$435.18",
+    "currency": "",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2012",
+    "order_id": "ORD-1011",
+    "carrier": "QuickLine",
+    "amount": "$210.01",
+    "currency": "",
+    "invoice_date": "27/12/2026"
+  },
+  {
+    "invoice_id": "INV-2013",
+    "order_id": "ORD-1012",
+    "carrier": "FastFreight",
+    "amount": "414.89",
+    "currency": "EUR",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2014",
+    "order_id": "ORD-1013",
+    "carrier": "ApexCargo",
+    "amount": "£245.04",
+    "currency": "",
+    "invoice_date": "2026-12-24T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2015",
+    "order_id": "ORD-1014",
+    "carrier": "MetroHaul",
+    "amount": "7427.50",
+    "currency": "INR",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-2016",
+    "order_id": "ORD-1015",
+    "carrier": "QuickLine",
+    "amount": "$194.08",
+    "currency": "",
+    "invoice_date": "12/12/2026"
+  },
+  {
+    "invoice_id": "INV-2017",
+    "order_id": "ORD-1016",
+    "carrier": "FastFreight",
+    "amount": "467.22",
+    "currency": "USD",
+    "invoice_date": "Dec 13, 2026"
+  },
+  {
+    "invoice_id": "INV-2018",
+    "order_id": "ORD-1017",
+    "carrier": "ApexCargo",
+    "amount": "€521.48",
+    "currency": "",
+    "invoice_date": "2026-12-23T08:30:00Z"
+  },
+  {
+    "invoice_id": "INV-2019",
+    "order_id": "ORD-1018",
+    "carrier": "MetroHaul",
+    "amount": "446.17",
+    "currency": "GBP",
+    "invoice_date": "2026-12-15"
+  },
+  {
+    "invoice_id": "INV-2020",
+    "order_id": "ORD-1020",
+    "carrier": "FastFreight",
+    "amount": "220.88",
+    "currency": "USD",
+    "invoice_date": "Dec 17, 2026"
+  },
+  {
+    "invoice_id": "INV-2021",
+    "order_id": "ORD-1021",
+    "carrier": "ApexCargo",
+    "amount": "$90.16",
+    "currency": "",
+    "invoice_date": "2026-12-18T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2022",
+    "order_id": "ORD-1022",
+    "carrier": "MetroHaul",
+    "amount": "218.24",
+    "currency": "EUR",
+    "invoice_date": "2026-12-25"
+  },
+  {
+    "invoice_id": "INV-2023",
+    "order_id": "ORD-1023",
+    "carrier": "QuickLine",
+    "amount": "£103.81",
+    "currency": "",
+    "invoice_date": "20/12/2026"
+  },
+  {
+    "invoice_id": "INV-2024",
+    "order_id": "ORD-1024",
+    "carrier": "FastFreight",
+    "amount": "13846.67",
+    "currency": "INR",
+    "invoice_date": "Dec 21, 2026"
+  },
+  {
+    "invoice_id": "INV-2025",
+    "order_id": "ORD-1025",
+    "carrier": "ApexCargo",
+    "amount": "$682.36",
+    "currency": "",
+    "invoice_date": "2026-12-22T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2026",
+    "order_id": "ORD-1026",
+    "carrier": "MetroHaul",
+    "amount": "106.73",
+    "currency": "USD",
+    "invoice_date": "2026-12-23"
+  },
+  {
+    "invoice_id": "INV-2027",
+    "order_id": "ORD-1027",
+    "carrier": "QuickLine",
+    "amount": "€231.60",
+    "currency": "",
+    "invoice_date": "24/12/2026"
+  },
+  {
+    "invoice_id": "INV-2028",
+    "order_id": "ORD-1028",
+    "carrier": "FastFreight",
+    "amount": "333.78",
+    "currency": "GBP",
+    "invoice_date": "Dec 11, 2026"
+  },
+  {
+    "invoice_id": "INV-2029",
+    "order_id": "ORD-1029",
+    "carrier": "ApexCargo",
+    "amount": "₹38,893.33",
+    "currency": "",
+    "invoice_date": "2026-12-23T08:30:00Z"
+  },
+  {
+    "invoice_id": "INV-2030",
+    "order_id": "ORD-1030",
+    "carrier": "MetroHaul",
+    "amount": "133.40",
+    "currency": "USD",
+    "invoice_date": "2026-12-13"
+  },
+  {
+    "invoice_id": "INV-2031",
+    "order_id": "ORD-1031",
+    "carrier": "QuickLine",
+    "amount": "$379.93",
+    "currency": "",
+    "invoice_date": "30/12/2026"
+  },
+  {
+    "invoice_id": "INV-2032",
+    "order_id": "ORD-1032",
+    "carrier": "FastFreight",
+    "amount": "222.59",
+    "currency": "EUR",
+    "invoice_date": "Dec 15, 2026"
+  },
+  {
+    "invoice_id": "INV-2033",
+    "order_id": "ORD-1033",
+    "carrier": "ApexCargo",
+    "amount": "£377.89",
+    "currency": "",
+    "invoice_date": "2026-12-16T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2034",
+    "order_id": "ORD-1034",
+    "carrier": "ApexCargo",
+    "amount": "46050.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-17"
+  },
+  {
+    "invoice_id": "INV-2035",
+    "order_id": "ORD-1035",
+    "carrier": "QuickLine",
+    "amount": "$137.74",
+    "currency": "",
+    "invoice_date": "18/12/2026"
+  },
+  {
+    "invoice_id": "INV-2036",
+    "order_id": "ORD-1036",
+    "carrier": "FastFreight",
+    "amount": "287.44",
+    "currency": "USD",
+    "invoice_date": "Dec 19, 2026"
+  },
+  {
+    "invoice_id": "INV-2037",
+    "order_id": "ORD-1037",
+    "carrier": "ApexCargo",
+    "amount": "€280.15",
+    "currency": "",
+    "invoice_date": "2026-12-20T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2038",
+    "order_id": "ORD-1038",
+    "carrier": "MetroHaul",
+    "amount": "210.93",
+    "currency": "GBP",
+    "invoice_date": "2026-12-21"
+  },
+  {
+    "invoice_id": "INV-2039",
+    "order_id": "ORD-1038",
+    "carrier": "MetroHaul",
+    "amount": "$552.88",
+    "currency": "",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2040",
+    "order_id": "ORD-1039",
+    "carrier": "QuickLine",
+    "amount": "₹14,157.50",
+    "currency": "",
+    "invoice_date": "27/12/2026"
+  },
+  {
+    "invoice_id": "INV-2041",
+    "order_id": "ORD-1040",
+    "carrier": "FastFreight",
+    "amount": "288.72",
+    "currency": "USD",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2042",
+    "order_id": "ORD-1041",
+    "carrier": "ApexCargo",
+    "amount": "$436.80",
+    "currency": "",
+    "invoice_date": "2026-12-24T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2043",
+    "order_id": "ORD-1042",
+    "carrier": "MetroHaul",
+    "amount": "202.47",
+    "currency": "EUR",
+    "invoice_date": "2026-12-11"
+  },
+  {
+    "invoice_id": "INV-2044",
+    "order_id": "ORD-1043",
+    "carrier": "QuickLine",
+    "amount": "£191.61",
+    "currency": "",
+    "invoice_date": "12/12/2026"
+  },
+  {
+    "invoice_id": "INV-2045",
+    "order_id": "ORD-1044",
+    "carrier": "FastFreight",
+    "amount": "17366.67",
+    "currency": "INR",
+    "invoice_date": "Dec 13, 2026"
+  },
+  {
+    "invoice_id": "INV-2046",
+    "order_id": "ORD-1045",
+    "carrier": "ApexCargo",
+    "amount": "$90.52",
+    "currency": "",
+    "invoice_date": "2026-12-14T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2047",
+    "order_id": "ORD-1046",
+    "carrier": "MetroHaul",
+    "amount": "338.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-2048",
+    "order_id": "ORD-1047",
+    "carrier": "QuickLine",
+    "amount": "€151.57",
+    "currency": "",
+    "invoice_date": "16/12/2026"
+  },
+  {
+    "invoice_id": "INV-2049",
+    "order_id": "ORD-1048",
+    "carrier": "FastFreight",
+    "amount": "334.93",
+    "currency": "GBP",
+    "invoice_date": "Dec 17, 2026"
+  },
+  {
+    "invoice_id": "INV-2050",
+    "order_id": "ORD-1049",
+    "carrier": "ApexCargo",
+    "amount": "₹55,043.33",
+    "currency": "",
+    "invoice_date": "2026-12-18T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2051",
+    "order_id": "ORD-1050",
+    "carrier": "MetroHaul",
+    "amount": "209.03",
+    "currency": "USD",
+    "invoice_date": "2026-12-19"
+  },
+  {
+    "invoice_id": "INV-2052",
+    "order_id": "ORD-1051",
+    "carrier": "QuickLine",
+    "amount": "$406.19",
+    "currency": "",
+    "invoice_date": "23/12/2026"
+  },
+  {
+    "invoice_id": "INV-2053",
+    "order_id": "ORD-1052",
+    "carrier": "FastFreight",
+    "amount": "362.15",
+    "currency": "EUR",
+    "invoice_date": "Dec 21, 2026"
+  },
+  {
+    "invoice_id": "INV-2054",
+    "order_id": "ORD-1053",
+    "carrier": "ApexCargo",
+    "amount": "£167.09",
+    "currency": "",
+    "invoice_date": "2026-12-22T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2055",
+    "order_id": "ORD-1054",
+    "carrier": "MetroHaul",
+    "amount": "11850.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-23"
+  },
+  {
+    "invoice_id": "INV-2056",
+    "order_id": "ORD-1055",
+    "carrier": "QuickLine",
+    "amount": "$490.38",
+    "currency": "",
+    "invoice_date": "24/12/2026"
+  },
+  {
+    "invoice_id": "INV-2057",
+    "order_id": "ORD-1056",
+    "carrier": "ApexCargo",
+    "amount": "571.80",
+    "currency": "USD",
+    "invoice_date": "Dec 11, 2026"
+  },
+  {
+    "invoice_id": "INV-2058",
+    "order_id": "ORD-1057",
+    "carrier": "ApexCargo",
+    "amount": "€108.81",
+    "currency": "",
+    "invoice_date": "2026-12-12T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2059",
+    "order_id": "ORD-1058",
+    "carrier": "MetroHaul",
+    "amount": "324.17",
+    "currency": "GBP",
+    "invoice_date": "2026-12-25"
+  },
+  {
+    "invoice_id": "INV-2060",
+    "order_id": "ORD-1059",
+    "carrier": "QuickLine",
+    "amount": "₹16,665.00",
+    "currency": "",
+    "invoice_date": "14/12/2026"
+  },
+  {
+    "invoice_id": "INV-2061",
+    "order_id": "ORD-1059",
+    "carrier": "QuickLine",
+    "amount": "$484.98",
+    "currency": "",
+    "invoice_date": "2026-12-16T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2062",
+    "order_id": "ORD-1060",
+    "carrier": "FastFreight",
+    "amount": "143.44",
+    "currency": "USD",
+    "invoice_date": "Dec 15, 2026"
+  },
+  {
+    "invoice_id": "INV-2063",
+    "order_id": "ORD-1062",
+    "carrier": "MetroHaul",
+    "amount": "145.42",
+    "currency": "EUR",
+    "invoice_date": "2026-12-17"
+  },
+  {
+    "invoice_id": "INV-2064",
+    "order_id": "ORD-1063",
+    "carrier": "QuickLine",
+    "amount": "£115.89",
+    "currency": "",
+    "invoice_date": "18/12/2026"
+  },
+  {
+    "invoice_id": "INV-2065",
+    "order_id": "ORD-1064",
+    "carrier": "FastFreight",
+    "amount": "44086.67",
+    "currency": "INR",
+    "invoice_date": "Dec 27, 2026"
+  },
+  {
+    "invoice_id": "INV-2066",
+    "order_id": "ORD-1065",
+    "carrier": "ApexCargo",
+    "amount": "$251.44",
+    "currency": "",
+    "invoice_date": "2026-12-20T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2067",
+    "order_id": "ORD-1066",
+    "carrier": "MetroHaul",
+    "amount": "83.08",
+    "currency": "USD",
+    "invoice_date": "2026-12-21"
+  },
+  {
+    "invoice_id": "INV-2068",
+    "order_id": "ORD-1067",
+    "carrier": "QuickLine",
+    "amount": "€444.11",
+    "currency": "",
+    "invoice_date": "30/12/2026"
+  },
+  {
+    "invoice_id": "INV-2069",
+    "order_id": "ORD-1068",
+    "carrier": "MetroHaul",
+    "amount": "352.11",
+    "currency": "GBP",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2070",
+    "order_id": "ORD-1069",
+    "carrier": "ApexCargo",
+    "amount": "₹19,753.33",
+    "currency": "",
+    "invoice_date": "2026-12-25T11:00:00Z"
+  },
+  {
+    "invoice_id": "INV-2071",
+    "order_id": "ORD-1070",
+    "carrier": "MetroHaul",
+    "amount": "190.40",
+    "currency": "USD",
+    "invoice_date": "2026-12-11"
+  },
+  {
+    "invoice_id": "INV-2072",
+    "order_id": "ORD-1071",
+    "carrier": "QuickLine",
+    "amount": "$184.94",
+    "currency": "",
+    "invoice_date": "12/12/2026"
+  },
+  {
+    "invoice_id": "INV-2073",
+    "order_id": "ORD-1073",
+    "carrier": "ApexCargo",
+    "amount": "£206.20",
+    "currency": "",
+    "invoice_date": "2026-12-14T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2074",
+    "order_id": "ORD-1074",
+    "carrier": "MetroHaul",
+    "amount": "15700.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-30"
+  },
+  {
+    "invoice_id": "INV-2075",
+    "order_id": "ORD-1075",
+    "carrier": "QuickLine",
+    "amount": "$145.11",
+    "currency": "",
+    "invoice_date": "16/12/2026"
+  },
+  {
+    "invoice_id": "INV-2076",
+    "order_id": "ORD-1076",
+    "carrier": "FastFreight",
+    "amount": "430.80",
+    "currency": "USD",
+    "invoice_date": "Dec 17, 2026"
+  },
+  {
+    "invoice_id": "INV-2001",
+    "order_id": "ORD-1001",
+    "carrier": "ApexCargo",
+    "amount": "$188.08",
+    "currency": "",
+    "invoice_date": "2026-12-12T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2006",
+    "order_id": "ORD-1006",
+    "carrier": "MetroHaul",
+    "amount": "393.20",
+    "currency": "USD",
+    "invoice_date": "2026-12-17"
+  },
+  {
+    "invoice_id": "INV-2011",
+    "order_id": "ORD-1010",
+    "carrier": "MetroHaul",
+    "amount": "$435.18",
+    "currency": "",
+    "invoice_date": "Dec 23, 2026"
+  },
+  {
+    "invoice_id": "INV-2016",
+    "order_id": "ORD-1015",
+    "carrier": "QuickLine",
+    "amount": "$194.08",
+    "currency": "",
+    "invoice_date": "12/12/2026"
+  },
+  {
+    "invoice_id": "INV-2021",
+    "order_id": "ORD-1021",
+    "carrier": "ApexCargo",
+    "amount": "$90.16",
+    "currency": "",
+    "invoice_date": "2026-12-18T09:15:00Z"
+  },
+  {
+    "invoice_id": "INV-2077",
+    "order_id": "ORD-9901",
+    "carrier": "ApexCargo",
+    "amount": "$645.00",
+    "currency": "",
+    "invoice_date": "2026-12-21"
+  },
+  {
+    "invoice_id": "INV-2078",
+    "order_id": "ORD-9902",
+    "carrier": "FastFreight",
+    "amount": "500.00",
+    "currency": "EUR",
+    "invoice_date": "22/12/2026"
+  },
+  {
+    "invoice_id": "INV-2079",
+    "order_id": "ORD-9903",
+    "carrier": "QuickLine",
+    "amount": "£381.89",
+    "currency": "",
+    "invoice_date": "Dec 24, 2026"
+  },
+  {
+    "invoice_id": "",
+    "order_id": "ORD-1008",
+    "carrier": "FastFreight",
+    "amount": "$195.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-19"
+  },
+  {
+    "invoice_id": "INV-ERR-02",
+    "order_id": "ORD-1015",
+    "carrier": "ApexCargo",
+    "amount": "$NaN_CORRUPT",
+    "currency": "USD",
+    "invoice_date": "2026-12-20"
+  },
+  {
+    "invoice_id": "INV-ERR-03",
+    "order_id": "ORD-1021",
+    "carrier": "MetroHaul",
+    "amount": "420.00",
+    "currency": "CHF",
+    "invoice_date": "21/12/2026"
+  },
+  {
+    "invoice_id": "INV-ERR-04",
+    "order_id": "ORD-1030",
+    "carrier": "QuickLine",
+    "amount": "-$180.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-22"
+  }
+]

@@ -1,0 +1,86 @@
+order_id,customer_name,customer_email,customer_tier,carrier,origin,destination,zone,weight_kg,order_value_usd,order_date,promised_date,erp_status
+ORD-1001,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Denver, CO",1,37.8,4142.80,09/12/2026,"Dec 14, 2026",Shipped
+ORD-1002,Vanguard Aerospace,supplychain@vanguardaero.example.com,Enterprise,MetroHaul,"Newark, NJ","Detroit, MI",2,59.6,3377.56,"Dec 10, 2026",2026-12-15T09:15:00Z,Shipped
+ORD-1003,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,MetroHaul,"Atlanta, GA","Miami, FL",3,46.6,1857.41,2026-12-11T09:15:00Z,2026-12-16,Shipped
+ORD-1004,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Austin, TX",4,44.6,4673.58,2026-12-20,27/12/2026,Shipped
+ORD-1005,Sunridge Pet Supply,support@sunridgepet.example.com,Standard,ApexCargo,"Columbus, OH","Seattle, WA",1,9.7,1448.50,13/12/2026,"Dec 18, 2026",Shipped
+ORD-1006,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Chicago, IL","Phoenix, AZ",2,36.8,1184.23,"Dec 14, 2026",2026-12-19T09:15:00Z,Cancelled
+ORD-1007,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,FastFreight,"Dallas, TX","Boston, MA",3,56.9,2855.73,2026-12-15T09:15:00Z,2026-12-20,Shipped
+ORD-1008,BlueOak Home Goods,orders@blueoak.example.com,Standard,FastFreight,"Newark, NJ","Denver, CO",4,39.1,1744.85,2026-12-16,21/12/2026,Shipped
+ORD-1009,Aegis Pharma Group,freight@aegispharma.example.com,Enterprise,ApexCargo,"Atlanta, GA","Detroit, MI",1,99.8,3262.93,17/12/2026,"Dec 22, 2026",Shipped
+ORD-1010,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Miami, FL",2,35.7,4499.80,"Dec 18, 2026",2026-12-23T09:15:00Z,Shipped
+ORD-1011,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Columbus, OH","Austin, TX",3,47.8,1947.57,2026-12-24T09:00:00Z,2027-01-02,Shipped
+ORD-1012,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,FastFreight,"Chicago, IL","Seattle, WA",4,16.9,1342.33,2026-12-20,25/12/2026,Shipped
+ORD-1013,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Phoenix, AZ",1,72.0,4810.15,21/12/2026,"Dec 26, 2026",Shipped
+ORD-1014,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Newark, NJ","Boston, MA",2,13.5,1020.57,"Dec 27, 2026",2027-01-03T00:00:00Z,Shipped
+ORD-1015,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Atlanta, GA","Denver, CO",3,42.4,2001.74,2026-12-09T09:15:00Z,2026-12-14,Shipped
+ORD-1016,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Detroit, MI",4,115.3,4494.97,2026-12-10,15/12/2026,Shipped
+ORD-1017,Meridian Robotics,shipping@meridianrobotics.example.com,Enterprise,ApexCargo,"Columbus, OH","Miami, FL",1,142.0,3926.08,20/12/2026,"Dec 27, 2026",Shipped
+ORD-1018,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Chicago, IL","Austin, TX",2,39.5,1392.09,"Dec 12, 2026",2026-12-17T09:15:00Z,Shipped
+ORD-1019,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,QuickLine,"Dallas, TX","Seattle, WA",3,103.0,4541.75,2026-12-13T09:15:00Z,2026-12-18,Cancelled
+ORD-1020,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,FastFreight,"Newark, NJ","Phoenix, AZ",4,40.9,2020.22,2026-12-14,19/12/2026,Shipped
+ORD-1021,Sunridge Pet Supply,support@sunridgepet.example.com,Standard,ApexCargo,"Atlanta, GA","Boston, MA",1,10.6,1815.94,15/12/2026,"Dec 20, 2026",Shipped
+ORD-1022,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Denver, CO",2,66.8,3278.59,"Dec 22, 2026",2026-12-28T00:00:00Z,Shipped
+ORD-1023,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Columbus, OH","Detroit, MI",3,21.3,1003.73,2026-12-17T09:15:00Z,2026-12-22,Shipped
+ORD-1024,BlueOak Home Goods,orders@blueoak.example.com,Standard,FastFreight,"Chicago, IL","Miami, FL",4,23.8,1031.30,2026-12-18,23/12/2026,Shipped
+ORD-1025,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Austin, TX",1,75.1,4134.94,19/12/2026,"Dec 24, 2026",Shipped
+ORD-1026,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Newark, NJ","Seattle, WA",2,19.9,1381.24,"Dec 20, 2026",2026-12-25T09:15:00Z,Shipped
+ORD-1027,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Atlanta, GA","Phoenix, AZ",3,61.4,1247.07,2026-12-21T09:15:00Z,2026-12-26,Shipped
+ORD-1028,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Boston, MA",4,102.0,4160.87,2026-12-08,13/12/2026,Shipped
+ORD-1029,Meridian Robotics,shipping@meridianrobotics.example.com,Enterprise,ApexCargo,"Columbus, OH","Denver, CO",1,115.2,3159.39,20/12/2026,"Dec 27, 2026",Shipped
+ORD-1030,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Chicago, IL","Detroit, MI",2,29.6,1112.42,"Dec 10, 2026",2026-12-15T09:15:00Z,Shipped
+ORD-1031,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,QuickLine,"Dallas, TX","Miami, FL",3,105.4,4878.00,2026-12-27T10:00:00Z,2027-01-03,Shipped
+ORD-1032,BlueOak Home Goods,orders@blueoak.example.com,Standard,FastFreight,"Newark, NJ","Austin, TX",4,47.0,1624.03,2026-12-12,17/12/2026,Shipped
+ORD-1033,Summit Trail Gear,warehouse@summittrail.example.com,Standard,ApexCargo,"Atlanta, GA","Seattle, WA",1,52.2,1995.71,13/12/2026,"Dec 18, 2026",Cancelled
+ORD-1034,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,ApexCargo,"Los Angeles, CA","Phoenix, AZ",2,38.5,3281.00,"Dec 14, 2026",2026-12-19T09:15:00Z,Shipped
+ORD-1035,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Columbus, OH","Boston, MA",3,23.3,1310.09,2026-12-15T09:15:00Z,2026-12-20,Shipped
+ORD-1036,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,FastFreight,"Chicago, IL","Denver, CO",4,61.7,1174.28,2026-12-16,21/12/2026,Shipped
+ORD-1037,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Detroit, MI",1,69.6,4640.37,17/12/2026,"Dec 22, 2026",Shipped
+ORD-1038,Vanguard Aerospace,supplychain@vanguardaero.example.com,Enterprise,MetroHaul,"Newark, NJ","Miami, FL",2,78.5,4176.42,"Dec 18, 2026",2026-12-23T09:15:00Z,Shipped
+ORD-1039,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Atlanta, GA","Austin, TX",3,34.2,2088.91,2026-12-24T09:00:00Z,2027-01-02,Shipped
+ORD-1040,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Seattle, WA",4,62.1,3356.25,2026-12-20,25/12/2026,Shipped
+ORD-1041,Summit Trail Gear,warehouse@summittrail.example.com,Standard,ApexCargo,"Columbus, OH","Phoenix, AZ",1,23.0,1629.78,21/12/2026,"Dec 26, 2026",Shipped
+ORD-1042,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Chicago, IL","Boston, MA",2,59.2,1659.96,"Dec 08, 2026",2026-12-13T09:15:00Z,Shipped
+ORD-1043,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,QuickLine,"Dallas, TX","Denver, CO",3,59.1,3638.74,2026-12-09T09:15:00Z,2026-12-14,Shipped
+ORD-1044,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,FastFreight,"Newark, NJ","Detroit, MI",4,37.0,2196.80,2026-12-10,15/12/2026,Shipped
+ORD-1045,Sunridge Pet Supply,support@sunridgepet.example.com,Standard,ApexCargo,"Atlanta, GA","Miami, FL",1,10.7,1018.18,11/12/2026,"Dec 16, 2026",Shipped
+ORD-1046,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Austin, TX",2,104.0,3030.26,"Dec 27, 2026",2027-01-03T00:00:00Z,Shipped
+ORD-1047,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Columbus, OH","Seattle, WA",3,32.1,1929.70,2026-12-13T09:15:00Z,2026-12-18,Shipped
+ORD-1048,BlueOak Home Goods,orders@blueoak.example.com,Standard,FastFreight,"Chicago, IL","Phoenix, AZ",4,29.8,982.59,2026-12-14,19/12/2026,Cancelled
+ORD-1049,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Boston, MA",1,93.2,4891.85,15/12/2026,"Dec 20, 2026",Shipped
+ORD-1050,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Newark, NJ","Denver, CO",2,57.1,2162.40,"Dec 16, 2026",2026-12-21T09:15:00Z,Shipped
+ORD-1051,Aegis Pharma Group,freight@aegispharma.example.com,Enterprise,QuickLine,"Atlanta, GA","Detroit, MI",3,114.3,2824.11,2026-12-20T08:30:00Z,2026-12-27,Shipped
+ORD-1052,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Miami, FL",4,94.1,4231.59,2026-12-18,23/12/2026,Shipped
+ORD-1053,Sunridge Pet Supply,support@sunridgepet.example.com,Standard,ApexCargo,"Columbus, OH","Austin, TX",1,44.5,1246.87,19/12/2026,"Dec 24, 2026",Shipped
+ORD-1054,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Chicago, IL","Seattle, WA",2,32.8,1045.02,"Dec 20, 2026",2026-12-25T09:15:00Z,Shipped
+ORD-1055,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,QuickLine,"Dallas, TX","Phoenix, AZ",3,139.9,3752.82,2026-12-21T09:15:00Z,2026-12-26,Shipped
+ORD-1056,BlueOak Home Goods,orders@blueoak.example.com,Standard,ApexCargo,"Newark, NJ","Boston, MA",4,23.0,2038.61,2026-12-08,13/12/2026,Shipped
+ORD-1057,Summit Trail Gear,warehouse@summittrail.example.com,Standard,ApexCargo,"Atlanta, GA","Denver, CO",1,18.2,1550.76,09/12/2026,"Dec 14, 2026",Shipped
+ORD-1058,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Detroit, MI",2,130.8,4716.52,"Dec 22, 2026",2026-12-28T00:00:00Z,Shipped
+ORD-1059,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Columbus, OH","Miami, FL",3,44.4,1287.98,2026-12-11T09:15:00Z,2026-12-16,Shipped
+ORD-1060,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,FastFreight,"Chicago, IL","Austin, TX",4,16.7,1691.66,2026-12-12,17/12/2026,Shipped
+ORD-1061,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Seattle, WA",1,94.3,4401.27,13/12/2026,"Dec 18, 2026",Cancelled
+ORD-1062,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Newark, NJ","Phoenix, AZ",2,38.2,1912.21,"Dec 14, 2026",2026-12-19T09:15:00Z,Shipped
+ORD-1063,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Atlanta, GA","Boston, MA",3,26.5,900.74,2026-12-15T09:15:00Z,2026-12-20,Shipped
+ORD-1064,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Denver, CO",4,137.2,2840.90,2026-12-24,02/01/2027,Shipped
+ORD-1065,Summit Trail Gear,warehouse@summittrail.example.com,Standard,ApexCargo,"Columbus, OH","Detroit, MI",1,55.4,2042.34,17/12/2026,"Dec 22, 2026",Shipped
+ORD-1066,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Chicago, IL","Miami, FL",2,11.3,1299.77,"Dec 18, 2026",2026-12-23T09:15:00Z,Shipped
+ORD-1067,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,QuickLine,"Dallas, TX","Austin, TX",3,139.2,4643.82,2026-12-27T10:00:00Z,2027-01-03,Shipped
+ORD-1068,Kestrel Bike Co,parts@kestrelbike.example.com,Standard,MetroHaul,"Newark, NJ","Seattle, WA",4,35.7,1011.35,2026-12-20,25/12/2026,Shipped
+ORD-1069,Sunridge Pet Supply,support@sunridgepet.example.com,Standard,ApexCargo,"Atlanta, GA","Phoenix, AZ",1,51.4,989.98,22/12/2026,"Dec 28, 2026",Shipped
+ORD-1070,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Boston, MA",2,49.1,4408.25,"Dec 08, 2026",2026-12-13T09:15:00Z,Shipped
+ORD-1071,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Columbus, OH","Denver, CO",3,39.3,1517.87,2026-12-09T09:15:00Z,2026-12-14,Shipped
+ORD-1072,BlueOak Home Goods,orders@blueoak.example.com,Standard,FastFreight,"Chicago, IL","Detroit, MI",4,57.7,1244.57,2026-12-10,15/12/2026,Cancelled
+ORD-1073,Helios Semiconductor,logistics@heliossemi.example.com,Enterprise,ApexCargo,"Dallas, TX","Miami, FL",1,58.3,3688.59,11/12/2026,"Dec 16, 2026",Shipped
+ORD-1074,Harborview Apparel,dispatch@harborview.example.com,Standard,MetroHaul,"Newark, NJ","Austin, TX",2,49.6,1601.08,"Dec 27, 2026",2027-01-03T00:00:00Z,Shipped
+ORD-1075,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Atlanta, GA","Seattle, WA",3,25.8,1161.50,2026-12-13T09:15:00Z,2026-12-18,Shipped
+ORD-1076,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,FastFreight,"Los Angeles, CA","Phoenix, AZ",4,106.5,4889.81,2026-12-14,19/12/2026,Shipped
+ORD-1002,Vanguard Aerospace,supplychain@vanguardaero.example.com,Enterprise,MetroHaul,"Newark, NJ","Detroit, MI",2,59.6,3377.56,"Dec 10, 2026",2026-12-15T09:15:00Z,Shipped
+ORD-1014,Copperleaf Roasters,wholesale@copperleaf.example.com,Standard,MetroHaul,"Newark, NJ","Boston, MA",2,13.5,1020.57,"Dec 27, 2026",2027-01-03T00:00:00Z,Shipped
+ORD-1027,Cedar & Pine Studio,hello@cedarpine.example.com,Standard,QuickLine,"Atlanta, GA","Phoenix, AZ",3,61.4,1247.07,2026-12-21T09:15:00Z,2026-12-26,Shipped
+ORD-1046,Stratos Cloud Hardware,fulfillment@stratoscloud.example.com,Enterprise,MetroHaul,"Los Angeles, CA","Austin, TX",2,104.0,3030.26,"Dec 27, 2026",2027-01-03T00:00:00Z,Shipped
+ORD-1063,BrightSpark Toys,shipping@brightspark.example.com,Standard,QuickLine,"Atlanta, GA","Boston, MA",3,26.5,900.74,2026-12-15T09:15:00Z,2026-12-20,Shipped
+ORD-ERR-01,Broken Carrier Corp,ops@brokencarrier.example.com,Enterprise,,"Chicago, IL","Boston, MA",2,42.0,3100.00,2026-12-15,2026-12-20,Shipped
+,Ghost Order LLC,ghost@example.com,Standard,FastFreight,"Dallas, TX","Miami, FL",3,19.5,1250.00,16/12/2026,21/12/2026,Shipped
+ORD-ERR-03,Bad Date Industries,supply@baddate.example.com,Enterprise,ApexCargo,"Newark, NJ","Seattle, WA",4,88.0,4400.00,2026-13-45,TBD_DATE,Shipped
+ORD-ERR-04,Corrupt Value Co,ap@corruptval.example.com,Standard,MetroHaul,"Atlanta, GA","Austin, TX",2,-15.0,NOT_A_NUMBER,"Dec 18, 2026","Dec 23, 2026",Shipped

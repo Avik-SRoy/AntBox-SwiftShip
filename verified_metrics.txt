@@ -1,0 +1,84 @@
+==============================================================================
+SWIFTSHIP LOGISTICS — VERIFIED SQLITE METRICS REFERENCE (verified_metrics.txt)
+==============================================================================
+Reference Timestamp (SNAPSHOT_NOW) : 2026-12-30T12:00:00Z
+SQLite Database File               : swiftship.db
+Billing Overcharge Tolerance       : 3.0%
+Stalled Shipment Threshold         : >48 hours without scan
+SLA Breach Penalty Rules           : Enterprise = 15% of order value | Standard = 5% of order value
+Stalled Shipment Exposure Rules    : Enterprise = 25% of order value | Standard = 10% of order value
+Non-Financial Conflict Admin Cost  : $150.00 per unresolved tracking/lifecycle conflict
+
+1. INGESTION & TABLE VOLUMES (IDEMPOTENCY VERIFIED ACROSS DOUBLE RUN)
+------------------------------------------------------------------------------
+Raw erp_orders.csv rows            : 85 -> Valid unique orders ingested: 76 (5 duplicates ignored, 4 quarantined)
+Raw carrier_webhooks.json events   : 293 -> Valid unique events ingested: 277 (12 duplicates ignored, 4 quarantined)
+Raw billing_invoices.json rows     : 88 -> Valid unique invoices ingested: 79 (5 duplicates ignored, 4 quarantined)
+Total Quarantined Records          : 12 (erp_orders=4, carrier_webhooks=4, billing_invoices=4)
+Total Reconciled Exceptions        : 46
+
+2. HEADLINE EXECUTIVE KPIs
+------------------------------------------------------------------------------
+Total Monthly Dollar Impact at Risk: $18,904.43
+Total Billing Overcharges Found    : $6,122.53 (across 16 invoices)
+Overall SLA Breach Rate            : 20.00% (14 / 70 active or fulfilled orders)
+  - Enterprise SLA Breach Rate     : 30.00% (9 / 30 Enterprise orders)
+  - Standard SLA Breach Rate       : 12.50% (5 / 40 Standard orders)
+Quarantined Corrupted Payloads     : 12 records safely isolated with 0 pipeline crashes
+
+3. DOLLAR IMPACT BREAKDOWN BY EXCEPTION TYPE
+------------------------------------------------------------------------------
+  - BILLING_OVERCHARGE   : $ 6,122.53  (16 exceptions |  32.4%)
+  - SLA_BREACH           : $ 5,452.22  (14 exceptions |  28.8%)
+  - STALLED_SHIPMENT     : $ 4,759.68  ( 7 exceptions |  25.2%)
+  - ORPHAN_OR_CONFLICT   : $ 2,570.00  ( 9 exceptions |  13.6%)
+
+4. DOLLAR IMPACT BREAKDOWN BY CARRIER
+------------------------------------------------------------------------------
+  - ApexCargo            : $ 7,081.45  (16 exceptions |  37.5%)
+  - FastFreight          : $ 4,394.44  ( 9 exceptions |  23.2%)
+  - MetroHaul            : $ 4,225.17  (10 exceptions |  22.4%)
+  - QuickLine            : $ 3,203.37  (11 exceptions |  16.9%)
+
+5A. TOP 3 SYSTEMIC WORKSTREAM FIXES (GROUPED BY CARRIER + EXCEPTION TYPE)
+------------------------------------------------------------------------------
+  #1 MetroHaul: File Carrier Billing Overcharge & Duplicate Invoice Dispute -> $2,369.27 (6 exceptions)
+  #2 ApexCargo: Enforce Contractual Late-Delivery SLA Penalty Recovery -> $2,360.16 (6 exceptions)
+  #3 ApexCargo: File Carrier Billing Overcharge & Duplicate Invoice Dispute -> $2,154.92 (6 exceptions)
+
+5B. TOP 3 SINGLE-RECORD EXCEPTIONS & ROOT CAUSE DIAGNOSES
+------------------------------------------------------------------------------
+  Rank #1 — EXC-STL-ORD-1004 (STALLED_SHIPMENT | Impact: $1,168.40): Enterprise/active order ORD-1004 for Stratos Cloud Hardware (Enterprise tier, order value $4,673.58, promised by 2026-12-27T23:59:59Z) shipped via FastFreight has had zero tracking movement between event EVT-5016 (Delayed at Memphis Hub) recorded at 2026-12-27T18:00:00Z and reference timestamp 2026-12-30T12:00:00Z. Associated freight billing (INV-2004) shows invoiced $232.72 vs contracted $232.72, while operational stalled-shipment exposure puts $1,168.40 directly at risk.
+  Rank #2 — EXC-STL-ORD-1017 (STALLED_SHIPMENT | Impact: $981.52): Enterprise/active order ORD-1017 for Meridian Robotics (Enterprise tier, order value $3,926.08, promised by 2026-12-27T23:59:59Z) shipped via ApexCargo has had zero tracking movement between event EVT-5062 (Delayed at Salt Lake Regional) recorded at 2026-12-27T05:00:00Z and reference timestamp 2026-12-30T12:00:00Z. Associated freight billing (INV-2018) shows invoiced $563.20 vs contracted $563.20, while operational stalled-shipment exposure puts $981.52 directly at risk.
+  Rank #3 — EXC-STL-ORD-1029 (STALLED_SHIPMENT | Impact: $789.85): Enterprise/active order ORD-1029 for Meridian Robotics (Enterprise tier, order value $3,159.39, promised by 2026-12-27T23:59:59Z) shipped via ApexCargo has had zero tracking movement between event EVT-5108 (Delayed at Memphis Hub) recorded at 2026-12-26T17:00:00Z and reference timestamp 2026-12-30T12:00:00Z. Associated freight billing (INV-2029) shows invoiced $466.72 vs contracted $466.72, while operational stalled-shipment exposure puts $789.85 directly at risk.
+
+6. READY-TO-SEND EMAIL #1 — CARRIER DISPUTE NOTICE SUMMARY
+------------------------------------------------------------------------------
+Target Carrier                     : MetroHaul
+Disputed Invoices Count            : 6
+Total Credit Memo Claim            : $2,369.27
+Subject                            : FORMAL BILLING DISPUTE — SwiftShip Logistics / MetroHaul — 6 Disputed Invoices Totaling $2,369.27
+Line Items:
+  * Order ORD-1038 | Invoice INV-2039 (2026-12-23T00:00:00Z): Invoiced $552.88 vs Contracted $0.00 -> Claim $552.88 [Duplicate Invoice]
+  * Order ORD-1010 | Invoice INV-2011 (2026-12-23T00:00:00Z): Invoiced $435.18 vs Contracted $0.00 -> Claim $435.18 [Duplicate Invoice]
+  * Order ORD-1018 | Invoice INV-2019 (2026-12-15T00:00:00Z): Invoiced $566.64 vs Contracted $160.63 -> Claim $406.01 [Rate Card Overcharge (>3%)]
+  * Order ORD-1006 | Invoice INV-2006 (2026-12-17T00:00:00Z): Invoiced $393.20 vs Contracted $0.00 -> Claim $393.20 [Cancelled Order Billed]
+  * Order ORD-1003 | Invoice INV-2003 (2026-12-14T00:00:00Z): Invoiced $510.15 vs Contracted $194.15 -> Claim $316.00 [Rate Card Overcharge (>3%)]
+  * Order ORD-1068 | Invoice INV-2069 (2026-12-23T00:00:00Z): Invoiced $447.18 vs Contracted $181.18 -> Claim $266.00 [Rate Card Overcharge (>3%)]
+
+7. READY-TO-SEND EMAIL #2 — ENTERPRISE CUSTOMER UPDATE SUMMARY
+------------------------------------------------------------------------------
+Customer                           : Stratos Cloud Hardware <fulfillment@stratoscloud.example.com>
+Impacted Order ID                  : ORD-1058 (Carrier: MetroHaul)
+Promised Delivery SLA              : 2026-12-28T00:00:00Z
+Pre-Approved 15% SLA Credit        : $707.48
+Subject                            : Proactive Enterprise Shipment & SLA Credit Update — Order ORD-1058 (Stratos Cloud Hardware)
+
+8. AUTOMATED GROUNDING & VERIFICATION AUDIT
+------------------------------------------------------------------------------
+Grounding Verified                 : True (0 mismatches)
+Verified Order IDs Cited           : ORD-1003, ORD-1004, ORD-1006, ORD-1010, ORD-1017, ORD-1018, ORD-1029, ORD-1038, ORD-1058, ORD-1068
+Verified Invoice IDs Cited         : INV-2003, INV-2004, INV-2006, INV-2011, INV-2018, INV-2019, INV-2029, INV-2039, INV-2069
+Verified Event IDs Cited           : EVT-5016, EVT-5062, EVT-5108, EVT-5212
+Verified Dollar Citations Count    : 40
+==============================================================================

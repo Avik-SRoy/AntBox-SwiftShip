@@ -1,8 +1,7 @@
 # SwiftShip Logistics — Freight Audit & SLA Reconciliation Control Tower
 
-- **🚀 Live Dashboard:** [PASTE YOUR LIVE STREAMLIT URL HERE] *(Public access — no login, setup, or external API key required)*
-- **📄 Customer Handover Pack:** [./CUSTOMER_HANDOVER.md](./CUSTOMER_HANDOVER.md)
-<!-- **Walkthrough Video (2–3 min):** [Link here] -->
+- **Live Dashboard:** [https://swiftship-controltower-antbox.streamlit.app]
+- **Customer Handover Pack:** [./CUSTOMER_HANDOVER.md]
 
 ---
 
